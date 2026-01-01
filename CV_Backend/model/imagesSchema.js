@@ -15,7 +15,7 @@ export const createImageModel = async(sequelize)=>{
                 model: 'Projects',
                 key: 'project_id'
             },
-    onDelete: 'CASCADE'
+            onDelete: 'CASCADE'
         },
 
         image_url: {
